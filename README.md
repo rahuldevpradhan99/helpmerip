@@ -1,5 +1,7 @@
 # HelpMeRip.
 
+**Live Demo:** [https://rahuldevpradhan99.github.io/helpmerip/](https://rahuldevpradhan99.github.io/helpmerip/)
+
 **Zero ads. Zero bro-science. Interactive 3D muscle atlas, biomechanics encyclopedia, looping GIF demos, vetted free coach programs, searchable Google Sheets database, and a custom workout plan builder tuned to your exact gym equipment.**
 
 ---

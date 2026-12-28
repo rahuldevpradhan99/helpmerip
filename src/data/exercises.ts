@@ -18,7 +18,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 5–10',
     romNote: 'Highest pec stretch near the sternum; elbows tucked ~45°–60° balance pec torque with anterior shoulder safety.',
     demoPattern: 'bench-press',
-    gifPath: '/demos/barbell-bench-press.gif',
+    gifPath: './demos/barbell-bench-press.gif',
     formCues: {
       setup: [
         'Pin eyes directly under the bar; plant feet firmly on the floor for subtle leg drive.',
@@ -60,7 +60,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 8–12',
     romNote: 'A 15°–30° bench bias targets the clavicular (upper) pec fibers; steeper angles (>45°) shift load heavily to front delts.',
     demoPattern: 'incline-db-press',
-    gifPath: '/demos/incline-dumbbell-press.gif',
+    gifPath: './demos/incline-dumbbell-press.gif',
     formCues: {
       setup: [
         'Set bench to 15°–30° incline (first or second notch above flat).',
@@ -101,7 +101,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 12–15',
     romNote: 'Unlike dumbbells (which lose resistance at the top), cables maintain steady peak tension right through full pec contraction.',
     demoPattern: 'cable-fly',
-    gifPath: '/demos/cable-chest-fly.gif',
+    gifPath: './demos/cable-chest-fly.gif',
     formCues: {
       setup: [
         'Set both pulleys above head height and step forward into a staggered stance.',
@@ -140,7 +140,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 8–20',
     romNote: 'Allows free scapular protraction and upward rotation at lockout, making it one of the most shoulder-healthy pressing patterns.',
     demoPattern: 'push-up',
-    gifPath: '/demos/push-up.gif',
+    gifPath: './demos/push-up.gif',
     formCues: {
       setup: [
         'Place hands slightly wider than shoulder width, fingers splayed gripping the floor.',
@@ -179,7 +179,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 8–12',
     romNote: 'Zero balance demand lets you push pecs safely to 0–1 RIR at the end of a session without a spotter.',
     demoPattern: 'machine-press',
-    gifPath: '/demos/machine-chest-press.gif',
+    gifPath: './demos/machine-chest-press.gif',
     formCues: {
       setup: [
         'Adjust seat height so handles align with mid-to-lower chest line.',
@@ -219,7 +219,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 5–12',
     romNote: 'Full dead-hang stretch loads the lats at long muscle length — the single strongest hypertrophy stimulus for back width.',
     demoPattern: 'pull-up',
-    gifPath: '/demos/pull-up.gif',
+    gifPath: './demos/pull-up.gif',
     formCues: {
       setup: [
         'Grip bar ~1.2–1.5× shoulder width with full thumbs-over wrap.',
@@ -258,7 +258,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 8–12',
     romNote: 'Anchored thighs eliminate momentum, making micro-loaded progressive overload far easier than strict bodyweight pull-ups.',
     demoPattern: 'lat-pulldown',
-    gifPath: '/demos/lat-pulldown.gif',
+    gifPath: './demos/lat-pulldown.gif',
     formCues: {
       setup: [
         'Lock thigh pad snugly against the top of your quads.',
@@ -297,7 +297,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 6–10',
     romNote: 'Allows maximum total load for back strength; pulling toward the navel biases lats, pulling higher biases upper back.',
     demoPattern: 'barbell-row',
-    gifPath: '/demos/barbell-row.gif',
+    gifPath: './demos/barbell-row.gif',
     formCues: {
       setup: [
         'Hinge hips back to a ~45° torso angle with a flat neutral spine.',
@@ -336,7 +336,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 8–12 / side',
     romNote: 'Support hand removes spinal loading while letting the lat stretch across the ribcage and finish tight against the iliac crest.',
     demoPattern: 'db-row',
-    gifPath: '/demos/single-arm-db-row.gif',
+    gifPath: './demos/single-arm-db-row.gif',
     formCues: {
       setup: [
         'Brace one hand firmly on a bench or rack with spine flat and parallel to floor.',
@@ -377,7 +377,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 8–12',
     romNote: 'Bracing on an incline bench strips away cheating and lower-back fatigue, making it ideal after heavy squats or deadlifts.',
     demoPattern: 'chest-supported-row',
-    gifPath: '/demos/chest-supported-db-row.gif',
+    gifPath: './demos/chest-supported-db-row.gif',
     formCues: {
       setup: [
         'Set bench to ~30°–45° incline; lay sternum firmly over the pad top.',
@@ -415,7 +415,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 10–12',
     romNote: 'A slightly wider MAG/straight bar with flared elbows emphasizes rhomboids & mid-traps; narrow neutral V-handle shifts load to lats.',
     demoPattern: 'seated-row',
-    gifPath: '/demos/seated-cable-row.gif',
+    gifPath: './demos/seated-cable-row.gif',
     formCues: {
       setup: [
         'Sit tall with soft knee bend, slight chest lift, and neutral lower back.',
@@ -453,7 +453,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 15–20',
     romNote: 'Trains external rotation under tension — the #1 neglected antagonist movement for heavy pressers and shoulder longevity.',
     demoPattern: 'face-pull',
-    gifPath: '/demos/face-pull.gif',
+    gifPath: './demos/face-pull.gif',
     formCues: {
       setup: [
         'Set rope attachment at upper-chest to forehead height.',
@@ -492,7 +492,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 8–15',
     romNote: 'Scalable from effortless (high bar, bent knees) to brutally hard (feet elevated, weighted vest) — ideal bridge to pull-ups.',
     demoPattern: 'inverted-row',
-    gifPath: '/demos/inverted-row.gif',
+    gifPath: './demos/inverted-row.gif',
     formCues: {
       setup: [
         'Set a barbell in a rack or Smith machine around waist height.',
@@ -532,7 +532,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 10–15',
     romNote: 'Upper trap fibers run slightly upward and outward; a tiny 10° forward lean aligns pull directly with fiber orientation.',
     demoPattern: 'shrug',
-    gifPath: '/demos/barbell-shrug.gif',
+    gifPath: './demos/barbell-shrug.gif',
     formCues: {
       setup: [
         'Hold bar at thigh level just outside hip width (use straps if grip limits load).',
@@ -569,7 +569,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 12–15',
     romNote: 'Neutral side-hand placement prevents the bar from grazing your hips/thighs for an unobstructed vertical line of pull.',
     demoPattern: 'db-shrug',
-    gifPath: '/demos/dumbbell-shrug.gif',
+    gifPath: './demos/dumbbell-shrug.gif',
     formCues: {
       setup: [
         'Stand tall with heavy dumbbells at sides, neutral grip, chin tucked slightly.',
@@ -605,7 +605,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 10–15',
     romNote: 'Use a rope or wide straight bar and stop around sternum/lower-shoulder height to avoid internal rotation impingement.',
     demoPattern: 'upright-row',
-    gifPath: '/demos/cable-upright-row.gif',
+    gifPath: './demos/cable-upright-row.gif',
     formCues: {
       setup: [
         'Attach rope or wide bar to low pulley; grip shoulder-width or slightly wider.',
@@ -643,7 +643,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '2–4 × 3–6',
     romNote: 'Trains total posterior-chain force production from a dead stop — unmatched carryover for raw strength and grip.',
     demoPattern: 'deadlift',
-    gifPath: '/demos/conventional-deadlift.gif',
+    gifPath: './demos/conventional-deadlift.gif',
     formCues: {
       setup: [
         'Stand with bar directly over mid-foot (laces); shins 1 inch from bar.',
@@ -682,7 +682,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 10–15',
     romNote: 'Pad below hip crease biases glutes/hams; flexing gently through upper/lower spine biases erector spinae directly.',
     demoPattern: 'back-extension',
-    gifPath: '/demos/back-extension.gif',
+    gifPath: './demos/back-extension.gif',
     formCues: {
       setup: [
         'Set top of pad just below hip bones so pelvis hinges freely.',
@@ -720,7 +720,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 6–10',
     romNote: 'Long lever arm means light loads (30–50% of squat) create huge erector & hamstring hypertrophy stimulus.',
     demoPattern: 'good-morning',
-    gifPath: '/demos/barbell-good-morning.gif',
+    gifPath: './demos/barbell-good-morning.gif',
     formCues: {
       setup: [
         'Rest bar low across upper back like a squat; keep soft 15° knee bend.',
@@ -760,7 +760,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 5–8',
     romNote: 'Standing vertical pressing demands full core stiffness and teaches optimal overhead scapular mechanics.',
     demoPattern: 'ohp',
-    gifPath: '/demos/overhead-press.gif',
+    gifPath: './demos/overhead-press.gif',
     formCues: {
       setup: [
         'Hold bar just outside shoulder width resting directly on anterior delts/clavicles.',
@@ -799,7 +799,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 8–12',
     romNote: 'Angling elbows ~30° forward into the scapular plane aligns the humeral head naturally inside the shoulder socket.',
     demoPattern: 'db-shoulder-press',
-    gifPath: '/demos/seated-db-shoulder-press.gif',
+    gifPath: './demos/seated-db-shoulder-press.gif',
     formCues: {
       setup: [
         'Set bench one notch shy of fully vertical (~75°–80°) for comfort and clearance.',
@@ -836,7 +836,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 12–15',
     romNote: 'Often redundant if you already bench and OHP heavily, but adds zero-joint-stress constant tension if anterior delts lag.',
     demoPattern: 'front-raise',
-    gifPath: '/demos/cable-front-raise.gif',
+    gifPath: './demos/cable-front-raise.gif',
     formCues: {
       setup: [
         'Face away from low pulley with rope or D-handle running cleanly between legs.',
@@ -874,7 +874,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 12–20',
     romNote: 'Torque peaks at horizontal (90° abduction). Use lighter strict loads; shrugging heavy dumbbells steals tension into upper traps.',
     demoPattern: 'lateral-raise',
-    gifPath: '/demos/dumbbell-lateral-raise.gif',
+    gifPath: './demos/dumbbell-lateral-raise.gif',
     formCues: {
       setup: [
         'Stand tall with subtle 10° hip hinge forward; keep arms angled ~20°–30° forward of sides.',
@@ -912,7 +912,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 12–18 / side',
     romNote: 'Setting the pulley at wrist height delivers maximal tension right at the bottom stretched position where dumbbells have zero load.',
     demoPattern: 'cable-lateral-raise',
-    gifPath: '/demos/cable-lateral-raise.gif',
+    gifPath: './demos/cable-lateral-raise.gif',
     formCues: {
       setup: [
         'Set pulley to wrist height; stand sideways holding the upright post for stability.',
@@ -949,7 +949,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 12–20',
     romNote: 'Removes forearm/grip fatigue completely by loading the humerus directly through elbow pads.',
     demoPattern: 'lateral-raise',
-    gifPath: '/demos/machine-lateral-raise.gif',
+    gifPath: './demos/machine-lateral-raise.gif',
     formCues: {
       setup: [
         'Adjust seat so shoulder joint aligns straight across the machine pivot axle.',
@@ -987,7 +987,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 12–20',
     romNote: 'Chest pad locks torso still, letting you isolate posterior delts completely without lower-back fatigue.',
     demoPattern: 'reverse-fly',
-    gifPath: '/demos/reverse-pec-deck.gif',
+    gifPath: './demos/reverse-pec-deck.gif',
     formCues: {
       setup: [
         'Set seat so handles sit slightly below or level with shoulders.',
@@ -1025,7 +1025,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 15–20',
     romNote: 'Can also be performed chest-supported on an incline bench to completely remove lower-back demand.',
     demoPattern: 'bent-rear-fly',
-    gifPath: '/demos/bent-db-rear-fly.gif',
+    gifPath: './demos/bent-db-rear-fly.gif',
     formCues: {
       setup: [
         'Hinge torso nearly parallel to the floor with a flat spine (or lay chest on bench).',
@@ -1062,7 +1062,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 15–20',
     romNote: 'Pulling across the midline directly matches posterior deltoid fiber angle for peak stretched-position loading.',
     demoPattern: 'reverse-fly',
-    gifPath: '/demos/cable-reverse-fly.gif',
+    gifPath: './demos/cable-reverse-fly.gif',
     formCues: {
       setup: [
         'Set pulleys at shoulder height; hold left cable ball with right hand and vice versa.',
@@ -1101,7 +1101,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 8–12',
     romNote: 'Classic heavy overload builder; swap to an EZ-curl bar if flat straight bars bother your wrists or medial elbows.',
     demoPattern: 'curl',
-    gifPath: '/demos/barbell-curl.gif',
+    gifPath: './demos/barbell-curl.gif',
     formCues: {
       setup: [
         'Stand shoulder-width with glutes/abs tight; grip bar shoulder-width supinated.',
@@ -1139,7 +1139,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 10–12',
     romNote: 'Arms hanging behind the torso place the biceps long head on a deep mechanical stretch — elite hypertrophy efficiency.',
     demoPattern: 'incline-curl',
-    gifPath: '/demos/incline-db-curl.gif',
+    gifPath: './demos/incline-db-curl.gif',
     formCues: {
       setup: [
         'Set bench to ~45°–60° incline; sit shoulders pinned back against pad.',
@@ -1176,7 +1176,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 10–15',
     romNote: 'Neutral wrist alignment offloads elbow tendons while thickening the brachialis under the biceps peak.',
     demoPattern: 'cable-curl',
-    gifPath: '/demos/cable-hammer-curl.gif',
+    gifPath: './demos/cable-hammer-curl.gif',
     formCues: {
       setup: [
         'Attach rope to lowest pulley; stand 1–2 feet back holding thumbs upward.',
@@ -1212,7 +1212,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 5–10',
     romNote: 'Turns the elbow flexors into a heavy compound mover carrying your entire bodyweight — massive biceps mechanical tension.',
     demoPattern: 'pull-up',
-    gifPath: '/demos/chin-up.gif',
+    gifPath: './demos/chin-up.gif',
     formCues: {
       setup: [
         'Grip bar shoulder-width with palms facing straight toward you.',
@@ -1251,7 +1251,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 10–15',
     romNote: 'Straight/V-bar permits heavier overload for lateral/medial heads; rope allows flare past thighs for full shortened lockout.',
     demoPattern: 'pushdown',
-    gifPath: '/demos/cable-pushdown.gif',
+    gifPath: './demos/cable-pushdown.gif',
     formCues: {
       setup: [
         'Set pulley high; stand close with slight forward lean and elbows glued near ribs.',
@@ -1288,7 +1288,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 10–15',
     romNote: 'Research shows overhead tricep work builds significantly more triceps long-head mass than pushdowns alone.',
     demoPattern: 'overhead-extension',
-    gifPath: '/demos/overhead-cable-extension.gif',
+    gifPath: './demos/overhead-cable-extension.gif',
     formCues: {
       setup: [
         'Set rope at low/mid pulley height; face away in a staggered stance holding rope behind head.',
@@ -1324,7 +1324,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 8–12',
     romNote: 'Angling upper arms ~15° back toward your head keeps constant gravity tension even at lockout.',
     demoPattern: 'skullcrusher',
-    gifPath: '/demos/db-skullcrusher.gif',
+    gifPath: './demos/db-skullcrusher.gif',
     formCues: {
       setup: [
         'Lie flat on bench holding dumbbells neutral grip straight up, tilted slightly back over forehead.',
@@ -1360,7 +1360,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 6–12',
     romNote: 'Stay more upright to emphasize triceps; lean torso ~25°–30° forward to shift leverage strongly onto lower chest.',
     demoPattern: 'dip',
-    gifPath: '/demos/parallel-bar-dip.gif',
+    gifPath: './demos/parallel-bar-dip.gif',
     formCues: {
       setup: [
         'Support yourself with shoulders depressed strongly down away from ears.',
@@ -1399,7 +1399,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 15–20',
     romNote: 'Let the dumbbell roll lightly toward the fingertips on the eccentric for full wrist flexor range.',
     demoPattern: 'wrist-curl',
-    gifPath: '/demos/db-wrist-curl.gif',
+    gifPath: './demos/db-wrist-curl.gif',
     formCues: {
       setup: [
         'Rest forearms flat along thighs or a bench, wrists hanging just off the edge, palms up.',
@@ -1435,7 +1435,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 10–15',
     romNote: 'Pronating the forearms suppresses biceps leverage, driving direct overload through the thick upper-forearm ridge.',
     demoPattern: 'curl',
-    gifPath: '/demos/reverse-curl.gif',
+    gifPath: './demos/reverse-curl.gif',
     formCues: {
       setup: [
         'Take an overhand (palms down) shoulder-width grip on straight or EZ bar.',
@@ -1471,7 +1471,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 30–60 sec',
     romNote: 'Directly improves deadlift/pull-up grip endurance while decompressing the thoracic spine and shoulder capsule.',
     demoPattern: 'dead-hang',
-    gifPath: '/demos/dead-hang.gif',
+    gifPath: './demos/dead-hang.gif',
     formCues: {
       setup: [
         'Grip bar firmly with thumbs wrapped around (never hookless unless advanced).',
@@ -1509,7 +1509,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 10–15',
     romNote: 'Best progressive-overload ab exercise — add 2.5–5 lb on the stack just like any other muscle you want to actually grow.',
     demoPattern: 'cable-crunch',
-    gifPath: '/demos/cable-crunch.gif',
+    gifPath: './demos/cable-crunch.gif',
     formCues: {
       setup: [
         'Kneel 2 feet from high pulley with rope locked firmly beside your ears/temples.',
@@ -1546,7 +1546,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 8–15',
     romNote: 'If your hips don’t curl upward off vertical at the top, you are mostly training hip flexors instead of rectus abdominis.',
     demoPattern: 'hanging-leg-raise',
-    gifPath: '/demos/hanging-leg-raise.gif',
+    gifPath: './demos/hanging-leg-raise.gif',
     formCues: {
       setup: [
         'Hang still from pull-up bar (straps optional if grip fails before abs).',
@@ -1582,7 +1582,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 8–12',
     romNote: 'Brutally effective full-core stability builder with unmatched lower-ab anti-arch transfer to squats and presses.',
     demoPattern: 'ab-wheel',
-    gifPath: '/demos/ab-wheel-rollout.gif',
+    gifPath: './demos/ab-wheel-rollout.gif',
     formCues: {
       setup: [
         'Kneel on a pad gripping wheel directly under shoulders.',
@@ -1619,7 +1619,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 30–45 sec',
     romNote: 'Actively pulling elbows toward toes and squeezing glutes makes a 30-second RKC plank vastly harder than a passive 3-minute plank.',
     demoPattern: 'plank',
-    gifPath: '/demos/plank.gif',
+    gifPath: './demos/plank.gif',
     formCues: {
       setup: [
         'Forearms planted under shoulders, body straight from ears to heels.',
@@ -1656,7 +1656,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 10–14 / side',
     romNote: 'Rotate through the thoracic ribcage while keeping pelvis calm and arms extended to load the oblique sling smoothly.',
     demoPattern: 'woodchopper',
-    gifPath: '/demos/cable-woodchopper.gif',
+    gifPath: './demos/cable-woodchopper.gif',
     formCues: {
       setup: [
         'Set pulley high (or shoulder height); stand sideways gripping handle with both hands.',
@@ -1692,7 +1692,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 30–45 sec / side',
     romNote: 'Directly trains quadratus lumborum and external/internal obliques with zero spinal flexion compression.',
     demoPattern: 'side-plank',
-    gifPath: '/demos/side-plank.gif',
+    gifPath: './demos/side-plank.gif',
     formCues: {
       setup: [
         'Stack elbow directly underneath shoulder, feet stacked (or staggered for easier balance).',
@@ -1728,7 +1728,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 30–40 yd / side',
     romNote: 'Asymmetric load forces the opposite oblique to fire hard keeping shoulders perfectly level with every step.',
     demoPattern: 'suitcase-carry',
-    gifPath: '/demos/suitcase-carry.gif',
+    gifPath: './demos/suitcase-carry.gif',
     formCues: {
       setup: [
         'Pick up one heavy dumbbell cleanly like a suitcase; stand tall chest lifted.',
@@ -1766,7 +1766,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 8–12',
     romNote: 'Peak resistance occurs at full hip lockout — complements deep squats and RDLs (which overload the stretched bottom).',
     demoPattern: 'hip-thrust',
-    gifPath: '/demos/barbell-hip-thrust.gif',
+    gifPath: './demos/barbell-hip-thrust.gif',
     formCues: {
       setup: [
         'Rest bottom of shoulder blades solidly across a padded bench with bar padded over hip crease.',
@@ -1805,7 +1805,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 8–12 / leg',
     romNote: 'Longer stance + slight torso lean biases deep glute stretch; shorter stance + upright torso shifts focus heavily to quads.',
     demoPattern: 'split-squat',
-    gifPath: '/demos/bulgarian-split-squat.gif',
+    gifPath: './demos/bulgarian-split-squat.gif',
     formCues: {
       setup: [
         'Sit on bench edge, extend working leg straight out to mark heel position; place rear laces flat on bench.',
@@ -1843,7 +1843,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 12–15',
     romNote: 'Teaches textbook hip-hinge mechanics safely with zero axial spinal compression; ideal bridge toward heavy RDLs.',
     demoPattern: 'pull-through',
-    gifPath: '/demos/cable-pull-through.gif',
+    gifPath: './demos/cable-pull-through.gif',
     formCues: {
       setup: [
         'Attach rope to low pulley, face away, walk out until stack hovers clearly.',
@@ -1880,7 +1880,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 15–20',
     romNote: 'Progress quickly to single-leg glute bridges or weighted hip thrusts once 20 reps feel easy.',
     demoPattern: 'glute-bridge',
-    gifPath: '/demos/glute-bridge.gif',
+    gifPath: './demos/glute-bridge.gif',
     formCues: {
       setup: [
         'Lie supine on floor, knees bent ~90°, heels hip-width apart.',
@@ -1918,7 +1918,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 5–10',
     romNote: 'High-bar placement with slight heel elevation maximizes knee travel and quad hypertrophy; low-bar allows more hip leverage for powerlifting.',
     demoPattern: 'squat',
-    gifPath: '/demos/barbell-back-squat.gif',
+    gifPath: './demos/barbell-back-squat.gif',
     formCues: {
       setup: [
         'Wedge upper back tightly beneath the bar; grip narrow enough to lock traps into a shelf.',
@@ -1958,7 +1958,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 8–15',
     romNote: 'Zero spinal axial load lets you take quads directly to mechanical failure safely. Lower foot placement biases quads; higher biases glutes.',
     demoPattern: 'leg-press',
-    gifPath: '/demos/leg-press.gif',
+    gifPath: './demos/leg-press.gif',
     formCues: {
       setup: [
         'Position feet mid-to-low on platform ~shoulder width, toes slightly flared.',
@@ -1996,7 +1996,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 10–15',
     romNote: 'Anterior counterbalance naturally keeps the torso tall and opens the hips for effortless deep-squat technique.',
     demoPattern: 'goblet-squat',
-    gifPath: '/demos/goblet-squat.gif',
+    gifPath: './demos/goblet-squat.gif',
     formCues: {
       setup: [
         'Cup top end of one dumbbell vertically right beneath chin/collarbone.',
@@ -2033,7 +2033,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 10–12 / leg',
     romNote: 'Great hypertrophy stimulus plus dynamic hip mobility and pelvic stabilization across every stride.',
     demoPattern: 'lunge',
-    gifPath: '/demos/walking-lunge.gif',
+    gifPath: './demos/walking-lunge.gif',
     formCues: {
       setup: [
         'Stand tall holding dumbbells at sides; keep shoulders packed back.',
@@ -2069,7 +2069,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 10–15',
     romNote: 'Squats barely grow the central rectus femoris because it crosses both hip & knee; leg extensions fill that critical hypertrophy gap.',
     demoPattern: 'leg-extension',
-    gifPath: '/demos/leg-extension.gif',
+    gifPath: './demos/leg-extension.gif',
     formCues: {
       setup: [
         'Align outer knee crease directly with the machine pivot bolt; pad sits just above ankles.',
@@ -2108,7 +2108,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 6–10',
     romNote: 'Arguably the #1 posterior-chain hypertrophy movement; stops right where hips stop moving backward (~mid-shin).',
     demoPattern: 'rdl',
-    gifPath: '/demos/barbell-rdl.gif',
+    gifPath: './demos/barbell-rdl.gif',
     formCues: {
       setup: [
         'Unrack bar tall at hip height; lock soft ~15° knee bend that stays frozen all set.',
@@ -2147,7 +2147,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 10–15',
     romNote: 'Studies show seated leg curls induce ~40% more hamstring growth than lying curls due to longer biarticular muscle stretch at the hip.',
     demoPattern: 'leg-curl',
-    gifPath: '/demos/seated-leg-curl.gif',
+    gifPath: './demos/seated-leg-curl.gif',
     formCues: {
       setup: [
         'Align knees right on the pivot axis; clamp thigh pad snugly down on lower quads.',
@@ -2183,7 +2183,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 8–12',
     romNote: 'Allows free lateral hand drift matching individual hip anatomy with less spinal intimidation than a straight barbell.',
     demoPattern: 'db-rdl',
-    gifPath: '/demos/dumbbell-rdl.gif',
+    gifPath: './demos/dumbbell-rdl.gif',
     formCues: {
       setup: [
         'Hold dumbbells smoothly against front/sides of thighs with proud chest and soft knees.',
@@ -2219,7 +2219,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 4–8 (eccentric)',
     romNote: 'Gold-standard evidence-based movement for hamstring strain prevention and elite eccentric force output.',
     demoPattern: 'nordic-curl',
-    gifPath: '/demos/nordic-curl.gif',
+    gifPath: './demos/nordic-curl.gif',
     formCues: {
       setup: [
         'Anchor ankles securely beneath a partner, heavy barbell, or Nordic pad; kneel on soft mat.',
@@ -2256,7 +2256,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 12–15',
     romNote: 'Adductor magnus acts as a huge hip extensor out of deep squats; direct training builds inner-thigh fullness and squat stability.',
     demoPattern: 'hip-adduction',
-    gifPath: '/demos/hip-adduction-machine.gif',
+    gifPath: './demos/hip-adduction-machine.gif',
     formCues: {
       setup: [
         'Adjust lever range as wide as feels comfortably stretched without sharp groin discomfort.',
@@ -2292,7 +2292,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 6–10 / side',
     romNote: 'Unlocks deep lateral hip mobility alongside loaded adductor stretch using just bodyweight or a light goblet weight.',
     demoPattern: 'cossack-squat',
-    gifPath: '/demos/cossack-squat.gif',
+    gifPath: './demos/cossack-squat.gif',
     formCues: {
       setup: [
         'Take a very wide stance (~2× shoulder width), toes turned out gently.',
@@ -2328,7 +2328,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 10–15',
     romNote: 'Wide stance with 30°–45° toe flare dramatically boosts adductor stretch and inner-thigh recruitment.',
     demoPattern: 'goblet-squat',
-    gifPath: '/demos/sumo-db-squat.gif',
+    gifPath: './demos/sumo-db-squat.gif',
     formCues: {
       setup: [
         'Stand wide outside shoulder width holding a heavy dumbbell vertical between thighs.',
@@ -2366,7 +2366,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3–4 × 10–15',
     romNote: 'Recent trials confirm pausing 2 full seconds in the deep stretched bottom beats bouncing heavy partial reps by a wide margin.',
     demoPattern: 'calf-raise',
-    gifPath: '/demos/standing-calf-raise.gif',
+    gifPath: './demos/standing-calf-raise.gif',
     formCues: {
       setup: [
         'Place balls of feet squarely on platform edge; knees stay straight (micro-soft, not bent).',
@@ -2402,7 +2402,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 12–20',
     romNote: 'With knees bent 90°, the gastrocnemius goes slack — isolating the underlying soleus that gives lower legs thickness from the front and side.',
     demoPattern: 'seated-calf-raise',
-    gifPath: '/demos/seated-db-calf-raise.gif',
+    gifPath: './demos/seated-db-calf-raise.gif',
     formCues: {
       setup: [
         'Sit on a flat bench, balls of feet elevated on a low plate/step, dumbbells stacked over lower thighs.',
@@ -2438,7 +2438,7 @@ export const EXERCISES: Exercise[] = [
     recommendedReps: '3 × 12–20 / leg',
     romNote: 'Holds one hand lightly on a wall/rail for stability — holds bodyweight load across one foot with brutal deep stretch.',
     demoPattern: 'calf-raise',
-    gifPath: '/demos/single-leg-calf-raise.gif',
+    gifPath: './demos/single-leg-calf-raise.gif',
     formCues: {
       setup: [
         'Stand ball of one foot on a stair/step edge; lightly steady yourself with fingertips on rail.',
