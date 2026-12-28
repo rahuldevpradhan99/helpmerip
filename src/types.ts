@@ -148,7 +148,87 @@ export interface SheetProgramRow {
   sampleDays: { label: string; exercises: string[] }[];
 }
 
-export type NavTab = 'bodymap' | 'encyclopedia' | 'programs' | 'builder' | 'sheets' | 'foundations';
+export type NavTab = 'bodymap' | 'encyclopedia' | 'programs' | 'builder' | 'ai' | 'sheets' | 'foundations';
+
+export type AIProvider = 'puter' | 'gemini' | 'openai';
+
+export interface AISettings {
+  provider: AIProvider;
+  puterModel: string;
+  geminiKey: string;
+  geminiModel: string;
+  openaiBaseUrl: string;
+  openaiKey: string;
+  openaiModel: string;
+}
+
+export type MealBudgetTier = 'budget-100' | 'moderate' | 'exclusive';
+
+export type DietPreference = 'veg' | 'eggitarian' | 'non-veg' | 'vegan' | 'jain';
+
+export interface AIMealItem {
+  slot: string;
+  name: string;
+  cuisine: string;
+  approxCostInr: string;
+  calories: number;
+  proteinG: number;
+  carbsG: number;
+  fatG: number;
+  fiberG: number;
+  ingredients: string[];
+  prepTip: string;
+}
+
+export interface PhysiqueAnalysisResult {
+  bodyFatEstimateRange: string;
+  confidence: 'Low' | 'Moderate' | 'Good';
+  physiqueCategory: string;
+  assessmentSummary: string;
+  spotReductionReality: string;
+  recommendedGoal: PlanGoalFormat;
+  dailyTargets: {
+    calories: number;
+    proteinG: number;
+    carbsG: number;
+    fatG: number;
+    fiberG: number;
+    stepsPerDay: string;
+  };
+  focusAreas: {
+    muscleId: MuscleId;
+    label: string;
+    why: string;
+    howToAddress: string;
+  }[];
+  recommendedExerciseIds: string[];
+  mealPlan: AIMealItem[];
+  hydrationAndRecovery: string[];
+  disclaimer: string;
+}
+
+export interface GymScanResult {
+  detectedGearIds: GearItemId[];
+  customGearDetected: { label: string; mapsTo: Equipment; reason: string }[];
+  summary: string;
+}
+
+export interface PlanPatchOperation {
+  dayIndex: number;
+  exerciseUid?: string;
+  action: 'swap' | 'update' | 'add' | 'remove';
+  newExerciseId?: string;
+  sets?: string;
+  reps?: string;
+  rest?: string;
+  reason: string;
+}
+
+export interface PlanPatchResult {
+  summary: string;
+  highlightMuscles: MuscleId[];
+  operations: PlanPatchOperation[];
+}
 
 export type PlanGoalFormat =
   | 'fat-loss'

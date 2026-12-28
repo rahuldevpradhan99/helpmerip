@@ -53,6 +53,14 @@
 - **Mifflin-St Jeor TDEE & Macro Calculator** (`Cut` / `Maintain` / `Bulk`)
 - Progressive overload 4-lever framework, RPE/RIR scale, weekly MEV/MAV/MRV volume landmarks, honest supplement evidence tiers, and common myths debunked.
 
+### 8. AI Studio (Puter.js + BYOK + On-Device MediaPipe Pose)
+- **Zero-Key Default via [Puter.js](https://js.puter.com/v2/)** (User-Pays browser model) **plus full BYOK (Bring Your Own Key)** support for **Google Gemini API** and any **OpenAI-compatible endpoint** (OpenAI, OpenRouter, Groq, Ollama), saved strictly in your browser `localStorage`.
+- **Physique, Body Fat % & Cuisine Meal Analyzer**: Upload a photo (compressed client-side — never stored) + height/weight/age/sex + diet (`Veg`, `Eggitarian`, `Non-Veg`, `Vegan`, `Jain`) + cuisine preference + budget mode (**`Student ≤ ₹100 / meal`**, `Moderate`, or `Exclusive / No Constraint`). Outputs an approximate visual body-fat % range, honest spot-reduction science check, a live **3D Body Map** of priority muscle areas, matched **My Gym** exercises with GIF demos, 1-click **"Build Plan For These Areas"**, and a 4-meal cuisine plan with approximate `₹` cost, calories, protein, carbs, fats, and fiber.
+- **Snap-a-Photo → `My Gym` Profile**: Upload 1–3 gym photos to auto-detect equipment from the 22-item catalog plus custom gear and save directly as a Gym Profile.
+- **Fix My Plan (Structured Plan Mutator)**: Describe an injury, busy machine, or time cap → generates exact JSON Before/After plan swaps with 1-click Apply.
+- **Hands-Free Voice Copilot**: Browser `SpeechRecognition` mic + optional spoken readout grounded in your active `My Gym` inventory.
+- **On-Device Webcam Form Checker**: Lazy-loaded **MediaPipe Pose Landmarker** running 100% locally in WebAssembly (zero video uploaded, `$0` forever) tracking joint angles and counting reps for Squat, Push-Up, Curl, and Overhead Press.
+
 ---
 
 ## Tech Stack

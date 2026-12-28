@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Search, X, Dumbbell, BookOpen, FileSpreadsheet, Crosshair, SlidersHorizontal } from 'lucide-react';
+import { Search, X, Dumbbell, BookOpen, FileSpreadsheet, Crosshair, SlidersHorizontal, Sparkles } from 'lucide-react';
 import { EXERCISES } from '../data/exercises';
 import { MUSCLES } from '../data/muscles';
 import { COACH_PROGRAMS } from '../data/programs';
@@ -104,6 +104,24 @@ export function CommandSearchModal({
               <div className="px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wider text-[#8C887F]">
                 Custom Workout Architect
               </div>
+              <button
+                type="button"
+                onClick={() => {
+                  onNavigateTab('ai');
+                  onClose();
+                }}
+                className="flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition hover:bg-[#FCECE9]"
+              >
+                <Sparkles className="h-3.5 w-3.5 text-[#C83223]" />
+                <div>
+                  <div className="text-xs font-semibold text-[#141413]">
+                    AI Studio (Puter.js + BYOK)
+                  </div>
+                  <div className="text-[11px] text-[#8C887F]">
+                    Photo fat-% &amp; ₹100/exclusive diet · Gym photo scanner · Plan mutator · Voice · Pose checker
+                  </div>
+                </div>
+              </button>
               <button
                 type="button"
                 onClick={() => {

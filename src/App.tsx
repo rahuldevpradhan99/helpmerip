@@ -8,13 +8,16 @@ import {
   Search,
   SlidersHorizontal,
   Warehouse,
+  Sparkles,
 } from 'lucide-react';
 import type { Exercise, MuscleId, NavTab } from './types';
 import { useGymEquipment } from './hooks/useGymEquipment';
+import { useAISettings } from './hooks/useAISettings';
 import { BodyMapExplorer } from './components/BodyMapExplorer';
 import { EncyclopediaView } from './components/EncyclopediaView';
 import { CoachProgramsView } from './components/CoachProgramsView';
 import { CustomPlanBuilderView } from './components/CustomPlanBuilderView';
+import { AIStudioView } from './components/AIStudioView';
 import { SheetsDatabaseView } from './components/SheetsDatabaseView';
 import { FoundationsView } from './components/FoundationsView';
 import { ExerciseDetailModal } from './components/ExerciseDetailModal';
@@ -22,12 +25,13 @@ import { CommandSearchModal } from './components/CommandSearchModal';
 import { GymInventoryModal } from './components/GymInventoryModal';
 
 const NAV_ITEMS: { id: NavTab; label: string; icon: typeof Crosshair }[] = [
-  { id: 'bodymap', label: '3D Body Map', icon: Crosshair },
-  { id: 'encyclopedia', label: 'Encyclopedia', icon: BookOpen },
-  { id: 'programs', label: 'Coach Programs', icon: Trophy },
-  { id: 'builder', label: 'Plan Builder', icon: SlidersHorizontal },
-  { id: 'sheets', label: 'Sheets DB', icon: FileSpreadsheet },
-  { id: 'foundations', label: 'Foundations', icon: Compass },
+  { id: 'bodymap', label: 'Body Map', icon: Crosshair },
+  { id: 'encyclopedia', label: 'Directory', icon: BookOpen },
+  { id: 'programs', label: 'Programs', icon: Trophy },
+  { id: 'builder', label: 'Builder', icon: SlidersHorizontal },
+  { id: 'ai', label: 'AI Studio', icon: Sparkles },
+  { id: 'sheets', label: 'Sheets', icon: FileSpreadsheet },
+  { id: 'foundations', label: 'Basics', icon: Compass },
 ];
 
 export function App() {
@@ -38,6 +42,7 @@ export function App() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [gymModalOpen, setGymModalOpen] = useState(false);
   const gym = useGymEquipment();
+  const ai = useAISettings();
 
   // Cmd+K / Ctrl+K quick jump
   useEffect(() => {
@@ -209,6 +214,18 @@ export function App() {
             onOpenExercise={setActiveExercise}
             gym={gym}
             onOpenGymModal={() => setGymModalOpen(true)}
+          />
+        )}
+        {activeTab === 'ai' && (
+          <AIStudioView
+            gym={gym}
+            ai={ai}
+            onOpenExercise={setActiveExercise}
+            onOpenGymModal={() => setGymModalOpen(true)}
+            onJumpToBuilder={() => {
+              setActiveTab('builder');
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
           />
         )}
         {activeTab === 'sheets' && <SheetsDatabaseView />}

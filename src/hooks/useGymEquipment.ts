@@ -166,6 +166,32 @@ export function useGymEquipment() {
     });
   };
 
+  const createProfileWithItems = (
+    name: string,
+    items: GearItemId[],
+    customItems: { label: string; mapsTo: Equipment; notes?: string }[],
+  ) => {
+    const clean = name.trim();
+    if (!clean) return;
+    const newId = `gym_${Date.now().toString(36)}`;
+    const nextProfile: GymProfile = {
+      id: newId,
+      name: clean,
+      items: [...items],
+      customItems: customItems.map((c, idx) => ({
+        id: `custom_${Date.now().toString(36)}_${idx}`,
+        label: c.label,
+        mapsTo: c.mapsTo,
+        notes: c.notes,
+      })),
+    };
+    setState((prev) => ({
+      ...prev,
+      profiles: [...prev.profiles, nextProfile],
+      activeId: newId,
+    }));
+  };
+
   return {
     profiles: state.profiles,
     activeProfile,
@@ -179,6 +205,7 @@ export function useGymEquipment() {
     addCustomGear,
     removeCustomGear,
     createProfile,
+    createProfileWithItems,
     renameActiveProfile,
     deleteProfile,
     canDoExercise: (exerciseId: string) => canDoExerciseWithGear(exerciseId, ownedItemSet),
